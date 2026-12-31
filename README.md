@@ -53,6 +53,7 @@ docker run -p 3001:3001 revisao-docker
 O arquivo `docker-compose.yml` sobe a aplicação e também um banco PostgreSQL.
 
 ```bash
+cp .env.example .env   # defina a senha do banco
 docker compose up --build
 ```
 
